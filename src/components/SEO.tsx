@@ -20,7 +20,7 @@ const SEO = ({
   title, 
   description, 
   keywords = "아시아리그 아이스하키, 아시아리그, 아이스하키, HL안양, 안양한라, 홋카이도 레드이글스, 도호쿠 프리블레이즈, 닛코 아이스벅스, 요코하마 그리츠, 스타즈 고베, HL ANYANG, RED EAGLES HOKKAIDO, TOHOKU FREE BLADES, NIKKO ICEBUCKS, YOKOHAMA GRITS, STARS KOBE, 경기 일정, 순위, 하이라이트, 실시간 경기, ALIH",
-  ogImage = "https://alhockey.fans/og-image.png",
+  ogImage = "https://alhockey.vercel.app/og-image.png",
   path = "",
   structuredData,
   noindex = false,
@@ -29,7 +29,7 @@ const SEO = ({
   const { i18n } = useTranslation();
   const currentLang = i18n.language;
   
-  const siteUrl = "https://alhockey.fans";
+  const siteUrl = "https://alhockey.vercel.app";
   const fullUrl = `${siteUrl}${path}`;
   
   // Language-specific site names

@@ -120,7 +120,7 @@ const Schedule = ({ hideHeader = false }: { hideHeader?: boolean }) => {
     "@type": "CollectionPage",
     "name": "아시아리그 아이스하키 경기 일정",
     "description": `아시아리그 아이스하키 ${selectedSeason} 시즌 전체 경기 일정과 결과`,
-    "url": "https://alhockey.fans/schedule",
+    "url": "https://alhockey.vercel.app/schedule",
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": filteredGames.slice(0, 10).map((game, index) => ({
@@ -140,8 +140,8 @@ const Schedule = ({ hideHeader = false }: { hideHeader?: boolean }) => {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.fans" },
-      { "@type": "ListItem", "position": 2, "name": t('nav.schedule'), "item": "https://alhockey.fans/schedule" }
+      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.vercel.app" },
+      { "@type": "ListItem", "position": 2, "name": t('nav.schedule'), "item": "https://alhockey.vercel.app/schedule" }
     ]
   };
 

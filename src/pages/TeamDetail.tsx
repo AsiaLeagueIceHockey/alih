@@ -247,11 +247,11 @@ const TeamDetail = () => {
     "alternateName": team.english_name,
     "sport": "Ice Hockey",
     "logo": team.logo,
-    "url": `https://alhockey.fans/team/${teamId}`,
+    "url": `https://alhockey.vercel.app/team/${teamId}`,
     "memberOf": {
       "@type": "SportsLeague",
       "name": "Asia League Ice Hockey",
-      "url": "https://alhockey.fans"
+      "url": "https://alhockey.vercel.app"
     },
     ...(team.team_info && {
       "location": {
@@ -273,8 +273,8 @@ const TeamDetail = () => {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.fans" },
-      { "@type": "ListItem", "position": 2, "name": team.name, "item": `https://alhockey.fans/team/${teamId}` }
+      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.vercel.app" },
+      { "@type": "ListItem", "position": 2, "name": team.name, "item": `https://alhockey.vercel.app/team/${teamId}` }
     ]
   };
 

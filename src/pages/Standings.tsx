@@ -177,8 +177,8 @@ const Standings = () => {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.fans" },
-      { "@type": "ListItem", "position": 2, "name": t('nav.standings'), "item": "https://alhockey.fans/standings" }
+      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.vercel.app" },
+      { "@type": "ListItem", "position": 2, "name": t('nav.standings'), "item": "https://alhockey.vercel.app/standings" }
     ]
   };
 

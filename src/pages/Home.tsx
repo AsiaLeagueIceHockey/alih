@@ -238,14 +238,14 @@ const Home = () => {
     "@type": "WebSite",
     "name": "아시아리그 아이스하키",
     "alternateName": ["Asia League Ice Hockey", "아시아리그하키"],
-    "url": "https://alhockey.fans",
+    "url": "https://alhockey.vercel.app",
     "description": `아시아리그 아이스하키 ${selectedSeason} 시즌 - 경기 일정, 실시간 스코어, 하이라이트 영상, 팀 순위, 선수 스탯, 최신 뉴스를 한 곳에서`,
     "inLanguage": "ko-KR",
     "potentialAction": {
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://alhockey.fans/schedule?q={search_term_string}"
+        "urlTemplate": "https://alhockey.vercel.app/schedule?q={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     },
@@ -254,7 +254,7 @@ const Home = () => {
       "name": "아시아리그 아이스하키",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://alhockey.fans/og-image.png"
+        "url": "https://alhockey.vercel.app/og-image.png"
       }
     },
     "sameAs": [
@@ -270,7 +270,7 @@ const Home = () => {
       "@type": "ListItem",
       "position": 1,
       "name": "홈",
-      "item": "https://alhockey.fans"
+      "item": "https://alhockey.vercel.app"
     }]
   };
 

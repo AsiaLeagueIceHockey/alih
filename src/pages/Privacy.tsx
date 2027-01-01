@@ -9,9 +9,9 @@ const Privacy = () => {
   const content = {
     ko: {
       title: "개인정보처리방침",
-      subtitle: "alhockey.fans 서비스에서 수집하고 사용하는 정보에 대한 안내",
+      subtitle: "alhockey.vercel.app 서비스에서 수집하고 사용하는 정보에 대한 안내",
       seoTitle: "개인정보처리방침",
-      seoDescription: "alhockey.fans 개인정보처리방침. Google 로그인, Supabase 인증, 푸시 알림, 서비스 운영 데이터 처리 기준을 안내합니다.",
+      seoDescription: "alhockey.vercel.app 개인정보처리방침. Google 로그인, Supabase 인증, 푸시 알림, 서비스 운영 데이터 처리 기준을 안내합니다.",
       updated: "최종 업데이트: 2026-03-17",
       sections: [
         {
@@ -63,9 +63,9 @@ const Privacy = () => {
     },
     ja: {
       title: "プライバシーポリシー",
-      subtitle: "alhockey.fans が収集・利用する情報に関する案内",
+      subtitle: "alhockey.vercel.app が収集・利用する情報に関する案内",
       seoTitle: "プライバシーポリシー",
-      seoDescription: "alhockey.fans のプライバシーポリシー。Google ログイン、Supabase 認証、プッシュ通知、運用データの取り扱いを案内します。",
+      seoDescription: "alhockey.vercel.app のプライバシーポリシー。Google ログイン、Supabase 認証、プッシュ通知、運用データの取り扱いを案内します。",
       updated: "最終更新日: 2026-03-17",
       sections: [
         {
@@ -117,9 +117,9 @@ const Privacy = () => {
     },
     en: {
       title: "Privacy Policy",
-      subtitle: "How alhockey.fans collects and uses account and service data",
+      subtitle: "How alhockey.vercel.app collects and uses account and service data",
       seoTitle: "Privacy Policy",
-      seoDescription: "Privacy Policy for alhockey.fans, including Google sign-in, Supabase authentication, push notifications, and service operations.",
+      seoDescription: "Privacy Policy for alhockey.vercel.app, including Google sign-in, Supabase authentication, push notifications, and service operations.",
       updated: "Last updated: 2026-03-17",
       sections: [
         {
