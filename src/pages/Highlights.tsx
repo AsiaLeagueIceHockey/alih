@@ -87,7 +87,7 @@ const Highlights = ({ hideHeader = false }: { hideHeader?: boolean }) => {
     "@type": "CollectionPage",
     "name": "아시아리그 아이스하키 하이라이트 영상",
     "description": `아시아리그 아이스하키 ${selectedSeason} 시즌 경기 하이라이트 영상 모음`,
-    "url": "https://alhockey.fans/highlights",
+    "url": "https://alhockey.vercel.app/highlights",
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": filteredGames?.slice(0, 5).map((game, index) => ({
@@ -106,8 +106,8 @@ const Highlights = ({ hideHeader = false }: { hideHeader?: boolean }) => {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://alhockey.fans" },
-      { "@type": "ListItem", "position": 2, "name": "하이라이트", "item": "https://alhockey.fans/highlights" }
+      { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://alhockey.vercel.app" },
+      { "@type": "ListItem", "position": 2, "name": "하이라이트", "item": "https://alhockey.vercel.app/highlights" }
     ]
   };
 

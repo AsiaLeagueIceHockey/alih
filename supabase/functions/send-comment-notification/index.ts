@@ -31,7 +31,7 @@ serve(async (req: Request) => {
     // VAPID 키 설정
     const vapidPublicKey = Deno.env.get('VAPID_PUBLIC_KEY') ?? '';
     const vapidPrivateKey = Deno.env.get('VAPID_PRIVATE_KEY') ?? '';
-    const vapidSubject = Deno.env.get('VAPID_SUBJECT') ?? 'mailto:admin@alhockey.fans';
+    const vapidSubject = Deno.env.get('VAPID_SUBJECT') ?? 'https://alhockey.vercel.app';
 
     webPush.setVapidDetails(vapidSubject, vapidPublicKey, vapidPrivateKey);
 

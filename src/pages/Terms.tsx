@@ -9,15 +9,15 @@ const Terms = () => {
   const content = {
     ko: {
       title: "서비스 이용약관",
-      subtitle: "alhockey.fans 서비스 이용에 적용되는 기본 조건",
+      subtitle: "alhockey.vercel.app 서비스 이용에 적용되는 기본 조건",
       seoTitle: "서비스 이용약관",
-      seoDescription: "alhockey.fans 서비스 이용약관. 계정 사용, 콘텐츠 이용, 서비스 변경, 책임 제한에 대한 기본 조건을 안내합니다.",
+      seoDescription: "alhockey.vercel.app 서비스 이용약관. 계정 사용, 콘텐츠 이용, 서비스 변경, 책임 제한에 대한 기본 조건을 안내합니다.",
       updated: "최종 업데이트: 2026-03-17",
       sections: [
         {
           heading: "1. 서비스 개요",
           body: [
-            "alhockey.fans는 아시아리그 아이스하키 관련 일정, 뉴스, 팀 정보, 선수 카드, 사용자 계정 기능을 제공하는 웹 서비스입니다.",
+            "alhockey.vercel.app는 아시아리그 아이스하키 관련 일정, 뉴스, 팀 정보, 선수 카드, 사용자 계정 기능을 제공하는 웹 서비스입니다.",
             "일부 기능은 로그인, 브라우저 지원, 외부 인증 제공자 상태에 따라 제한될 수 있습니다.",
           ],
         },
@@ -60,15 +60,15 @@ const Terms = () => {
     },
     ja: {
       title: "利用規約",
-      subtitle: "alhockey.fans の利用に適用される基本条件",
+      subtitle: "alhockey.vercel.app の利用に適用される基本条件",
       seoTitle: "利用規約",
-      seoDescription: "alhockey.fans の利用規約。アカウント利用、コンテンツ利用、サービス変更、責任制限の基本条件を案内します。",
+      seoDescription: "alhockey.vercel.app の利用規約。アカウント利用、コンテンツ利用、サービス変更、責任制限の基本条件を案内します。",
       updated: "最終更新日: 2026-03-17",
       sections: [
         {
           heading: "1. サービス概要",
           body: [
-            "alhockey.fans は、アジアリーグアイスホッケーの日程、ニュース、チーム情報、選手カード、アカウント機能を提供するウェブサービスです。",
+            "alhockey.vercel.app は、アジアリーグアイスホッケーの日程、ニュース、チーム情報、選手カード、アカウント機能を提供するウェブサービスです。",
             "一部の機能はログイン状態、ブラウザ対応、外部認証提供者の状態により制限される場合があります。",
           ],
         },
@@ -111,15 +111,15 @@ const Terms = () => {
     },
     en: {
       title: "Terms of Service",
-      subtitle: "Core conditions for using alhockey.fans",
+      subtitle: "Core conditions for using alhockey.vercel.app",
       seoTitle: "Terms of Service",
-      seoDescription: "Terms of Service for alhockey.fans, including account use, content use, service changes, and limitation of liability.",
+      seoDescription: "Terms of Service for alhockey.vercel.app, including account use, content use, service changes, and limitation of liability.",
       updated: "Last updated: 2026-03-17",
       sections: [
         {
           heading: "1. Service overview",
           body: [
-            "alhockey.fans is a web service for Asia League Ice Hockey schedules, news, team information, player cards, and account features.",
+            "alhockey.vercel.app is a web service for Asia League Ice Hockey schedules, news, team information, player cards, and account features.",
             "Some features may depend on sign-in status, browser support, and the availability of external identity providers.",
           ],
         },

@@ -23,7 +23,7 @@ serve(async (req) => {
     const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
     // [변경 2] 도메인 변경 반영
-    const siteUrl = 'https://alhockey.fans';
+    const siteUrl = 'https://alhockey.vercel.app';
     const today = new Date().toISOString().split('T')[0];
 
     // --- 이하 로직 동일 ---

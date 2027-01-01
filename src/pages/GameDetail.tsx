@@ -406,18 +406,18 @@ const GameDetail = () => {
       "@type": "SportsTeam",
       "name": homeTeam?.name,
       "logo": homeTeam?.logo,
-      "url": `https://alhockey.fans/team/${homeTeam?.id}`
+      "url": `https://alhockey.vercel.app/team/${homeTeam?.id}`
     },
     "awayTeam": {
       "@type": "SportsTeam",
       "name": awayTeam?.name,
       "logo": awayTeam?.logo,
-      "url": `https://alhockey.fans/team/${awayTeam?.id}`
+      "url": `https://alhockey.vercel.app/team/${awayTeam?.id}`
     },
     "organizer": {
       "@type": "SportsOrganization",
       "name": t('seo.leagueName'),
-      "url": "https://alhockey.fans"
+      "url": "https://alhockey.vercel.app"
     },
     ...(isCompleted && scheduleData.home_alih_team_score !== null && {
       "competitor": [

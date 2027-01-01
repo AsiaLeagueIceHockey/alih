@@ -148,15 +148,15 @@ const News = () => {
     "@type": "CollectionPage",
     "name": "아시아리그 아이스하키 뉴스",
     "description": `아시아리그 아이스하키 ${selectedSeason} 시즌 최신 뉴스와 영상`,
-    "url": "https://alhockey.fans/news",
+    "url": "https://alhockey.vercel.app/news",
   };
 
   const breadcrumbData = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.fans" },
-      { "@type": "ListItem", "position": 2, "name": t('nav.news'), "item": "https://alhockey.fans/news" }
+      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.vercel.app" },
+      { "@type": "ListItem", "position": 2, "name": t('nav.news'), "item": "https://alhockey.vercel.app/news" }
     ]
   };
 

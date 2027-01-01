@@ -100,7 +100,7 @@ const TeamRoster = () => {
     "alternateName": team.english_name,
     "sport": "Ice Hockey",
     "logo": team.logo,
-    "url": `https://alhockey.fans/roster/${teamId}`,
+    "url": `https://alhockey.vercel.app/roster/${teamId}`,
     "athlete": players?.slice(0, 10).map(player => ({
       "@type": "Person",
       "name": player.name,
@@ -116,9 +116,9 @@ const TeamRoster = () => {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.fans" },
-      { "@type": "ListItem", "position": 2, "name": getLocalizedTeamName(team, currentLang), "item": `https://alhockey.fans/team/${teamId}` },
-      { "@type": "ListItem", "position": 3, "name": t('team.roster'), "item": `https://alhockey.fans/roster/${teamId}` }
+      { "@type": "ListItem", "position": 1, "name": t('nav.home'), "item": "https://alhockey.vercel.app" },
+      { "@type": "ListItem", "position": 2, "name": getLocalizedTeamName(team, currentLang), "item": `https://alhockey.vercel.app/team/${teamId}` },
+      { "@type": "ListItem", "position": 3, "name": t('team.roster'), "item": `https://alhockey.vercel.app/roster/${teamId}` }
     ]
   };
 

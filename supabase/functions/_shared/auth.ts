@@ -1,7 +1,7 @@
 import { createClient, User } from 'https://esm.sh/@supabase/supabase-js@2.80.0';
 
 const allowedOrigins = new Set([
-  'https://alhockey.fans',
+  'https://alhockey.vercel.app',
   'http://localhost:8080',
   'http://localhost:5173',
 ]);
